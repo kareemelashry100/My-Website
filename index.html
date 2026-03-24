@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Karim Elashry – Personal Website</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- HEADER with profile image, name, title, description -->
+  <header class="site-header">
+    <div class="header-content">
+      <img src="profile.jpg" alt="Karim Elashry profile photo" class="profile-img">
+      <div class="header-text">
+        <h1>Karim Elashry</h1>
+        <p class="title">Fullstack Developer</p>
+        <p class="short-desc">Computer Science student interested in programming and web development.</p>
+      </div>
+    </div>
+  </header>
+
+  <!-- NAVIGATION MENU (inline list with anchor links) -->
+  <nav class="navbar">
+    <ul>
+      <li><a href="#home">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#education">Education</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- MAIN CONTENT – sections with IDs for internal linking -->
+  <main class="container">
+
+    <!-- Home section (optional anchor target, can be same as header) -->
+    <section id="home" class="section-card">
+      <h2>Home</h2>
+      <p>Welcome to my personal website. I'm <span class="highlight">Karim Elashry</span>, a Computer Science student at UNN with a passion for building things for the web. Feel free to explore!</p>
+    </section>
+
+    <!-- ABOUT ME section -->
+    <section id="about" class="section-card">
+      <h2>About Me</h2>
+      <p>I am deeply passionate about programming and love turning ideas into code. Building web applications and exploring new technologies keeps me motivated every day. Whether it's frontend design or backend logic, I enjoy the full spectrum of development.</p>
+    </section>
+
+    <!-- EDUCATION section with list -->
+    <section id="education" class="section-card">
+      <h2>Education</h2>
+      <ul class="edu-list">
+        <li><strong>Lobachevsky State University of Nizhni Novgorod (UNN)</strong> – Computer Science</li>
+      </ul>
+    </section>
+
+    <!-- SKILLS section with bullet list -->
+    <section id="skills" class="section-card">
+      <h2>Skills</h2>
+      <ul class="skills-list">
+        <li>.Net</li>
+        <li>C#</li>
+        <li>Flutter</li>
+        <li>C++</li>
+        <li>BackEnd Development</li>
+      </ul>
+    </section>
+
+    <!-- PROJECTS placeholder (you can later add cards) -->
+    <section id="projects" class="section-card">
+      <h2>Projects</h2>
+      <p>Here are some of my academic and personal projects (coming soon). I'm working on web apps and small tools using .NET, Flutter, and C++.</p>
+      <!-- simple card-style example (div with background, spacing) -->
+      <div class="project-card">
+        <h3>Sample project</h3>
+        <p>A mini web app built with HTML/CSS and C# backend – demonstrates basic CRUD.</p>
+      </div>
+      <div class="project-card">
+        <h3>Flutter interface</h3>
+        <p>Cross-platform mobile UI for a university task manager.</p>
+      </div>
+    </section>
+
+    <!-- CONTACT section with email, phone, github as inline links -->
+    <section id="contact" class="section-card">
+      <h2>Contact</h2>
+      <p>
+        <span>📧 Email:</span> <a href="mailto:kareemelashry@yandex.com">kareemelashry@yandex.com</a><br>
+        <span>📞 Phone:</span> <a href="tel:+79991411875">+7 999 141-18-75</a><br>
+        <span>🐙 GitHub:</span> <a href="https://github.com/kareemelashry100" target="_blank">github.com/kareemelashry100</a>
+      </p>
+    </section>
+  </main>
+
+  <!-- FOOTER with required text -->
+  <footer class="site-footer">
+    <p>Laboratory Work №1 – Personal Website<br>Karim Elashry</p>
+  </footer>
+
+</body>
+</html>
